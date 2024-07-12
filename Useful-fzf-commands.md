@@ -1,4 +1,3 @@
-## Useful `fzf` commands
 * We can use either arrow keys or `CTRL + K` and `CTRL + J` to move up and down the selection.
 * Search from all the files in the current directory: `fzf` or `CTRL + t`.
 * History search: `CTRL + R`.
